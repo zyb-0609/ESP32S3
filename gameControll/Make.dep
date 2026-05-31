@@ -1,0 +1,70 @@
+# Gen Make.dep automatically
+controll.c.home.zyb.vela-opensource.apps.examples.gameControll.o: \
+ controll.c /home/zyb/vela-opensource/nuttx/include/nuttx/config.h \
+ /home/zyb/vela-opensource/nuttx/include/stdio.h \
+ /home/zyb/vela-opensource/nuttx/include/sys/types.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/compiler.h \
+ /home/zyb/vela-opensource/nuttx/include/stdint.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/types.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/inttypes.h \
+ /home/zyb/vela-opensource/nuttx/include/limits.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/limits.h \
+ /home/zyb/vela-opensource/prebuilts/gcc/linux-x86_64/xtensa-esp32s3-elf/lib/gcc/xtensa-esp32s3-elf/12.2.0/include/stdarg.h \
+ /home/zyb/vela-opensource/nuttx/include/time.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/fs/fs.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/fs/ioctl.h \
+ /home/zyb/vela-opensource/nuttx/include/stdbool.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/serial/tioctl.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/fs/uio.h \
+ /home/zyb/vela-opensource/nuttx/include/sys/uio.h \
+ /home/zyb/vela-opensource/nuttx/include/dirent.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/atomic.h \
+ /home/zyb/vela-opensource/prebuilts/gcc/linux-x86_64/xtensa-esp32s3-elf/lib/gcc/xtensa-esp32s3-elf/12.2.0/include/stdatomic.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/mutex.h \
+ /home/zyb/vela-opensource/nuttx/include/assert.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/semaphore.h \
+ /home/zyb/vela-opensource/nuttx/include/errno.h \
+ /home/zyb/vela-opensource/nuttx/include/semaphore.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/queue.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/clock.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/lib/math32.h \
+ /home/zyb/vela-opensource/nuttx/include/inttypes.h \
+ /home/zyb/vela-opensource/nuttx/include/stddef.h \
+ /home/zyb/vela-opensource/nuttx/include/strings.h \
+ /home/zyb/vela-opensource/nuttx/include/string.h \
+ /home/zyb/vela-opensource/nuttx/include/alloca.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/mm/map.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/mm/gran.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/spawn.h \
+ /home/zyb/vela-opensource/nuttx/include/spawn.h \
+ /home/zyb/vela-opensource/nuttx/include/sched.h \
+ /home/zyb/vela-opensource/nuttx/include/signal.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/irq.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/irq.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/syscall.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/xtensa/core.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/chip/core-isa.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/chip/tie.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/xtensa/xtensa_corebits.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/xtensa/xtensa_specregs.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/xtensa/xtensa_coproc.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/chip/irq.h \
+ /home/zyb/vela-opensource/nuttx/include/arch/lx7/irq.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/lib/lib.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/kmalloc.h \
+ /home/zyb/vela-opensource/nuttx/include/stdlib.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/mm/mm.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/userspace.h \
+ /home/zyb/vela-opensource/nuttx/include/pthread.h \
+ /home/zyb/vela-opensource/nuttx/include/unistd.h \
+ /home/zyb/vela-opensource/nuttx/include/malloc.h \
+ /home/zyb/vela-opensource/nuttx/include/fcntl.h \
+ /home/zyb/vela-opensource/nuttx/include/sys/socket.h \
+ /home/zyb/vela-opensource/nuttx/include/netinet/in.h \
+ /home/zyb/vela-opensource/nuttx/include/endian.h \
+ /home/zyb/vela-opensource/nuttx/include/sys/endian.h \
+ /home/zyb/vela-opensource/nuttx/include/netinet/tcp.h \
+ /home/zyb/vela-opensource/nuttx/include/arpa/inet.h \
+ /home/zyb/vela-opensource/nuttx/include/nuttx/input/buttons.h
+# No files specified for dependency generation
+# No files specified for dependency generation

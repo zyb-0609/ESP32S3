@@ -1,0 +1,6 @@
+ifup wlan0
+wapi psk wlan0 zyb152110000 3
+wapi essid wlan0 40S 1
+renew wlan0 &
+zybControll &
+
