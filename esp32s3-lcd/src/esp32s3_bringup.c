@@ -1,5 +1,5 @@
 /****************************************************************************
- * boards/xtensa/esp32s3/esp32s3-eye/src/esp32s3_bringup.c
+ * boards/xtensa/esp32s3/esp32s3-lcd/src/esp32s3_bringup.c
  *
  * Licensed to the Apache Software Foundation (ASF) under one or more
  * contributor license agreements.  See the NOTICE file distributed with
@@ -58,17 +58,11 @@
 #  include "esp32s3_rt_timer.h"
 #endif
 
-#ifdef CONFIG_ESP32S3_I2C
-#  include "esp32s3_i2c.h"
-#endif
 
 #ifdef CONFIG_WATCHDOG
 #  include "esp32s3_board_wdt.h"
 #endif
 
-#ifdef CONFIG_INPUT_BUTTONS
-#  include <nuttx/input/buttons.h>
-#endif
 
 #ifdef CONFIG_ESP32S3_SPI
 #  include "esp32s3_spi.h"
@@ -106,7 +100,18 @@
 int esp32s3_bringup(void)
 {
   int ret;
+ ret = board_lcd_initialize();
+  if (ret < 0)
+    {
+      syslog(LOG_ERR, "ERROR: Failed to initialize LCD.\n");
+      return ret;
+    }
 
+  ret = lcddev_register(0);
+  if (ret < 0)
+    {
+      syslog(LOG_ERR, "ERROR: lcddev_register() failed: %d\n", ret);
+    }
 #ifdef CONFIG_FS_PROCFS
   /* Mount the procfs file system */
 
@@ -156,26 +161,6 @@ int esp32s3_bringup(void)
     }
 #endif
 
-#ifdef CONFIG_I2C_DRIVER
-  /* Configure I2C peripheral interfaces */
-
-  ret = board_i2c_init();
-  if (ret < 0)
-    {
-      syslog(LOG_ERR, "Failed to initialize I2C driver: %d\n", ret);
-    }
-#endif
-
-#ifdef CONFIG_INPUT_BUTTONS
-  /* Register the BUTTON driver */
-
-  ret = btn_lower_initialize("/dev/buttons");
-  if (ret < 0)
-    {
-      syslog(LOG_ERR, "Failed to initialize button driver: %d\n", ret);
-    }
-#endif
-
 #ifdef CONFIG_ESP32S3_SPIFLASH
   ret = board_spiflash_init();
   if (ret)
@@ -208,40 +193,6 @@ int esp32s3_bringup(void)
     {
       syslog(LOG_ERR, "ERROR: Failed to initialize wireless subsystem=%d\n",
              ret);
-    }
-#endif
-
-#endif
-
-#if defined(CONFIG_DEV_GPIO) && !defined(CONFIG_GPIO_LOWER_HALF)
-  ret = esp32s3_gpio_init();
-  if (ret < 0)
-    {
-      syslog(LOG_ERR, "Failed to initialize GPIO Driver: %d\n", ret);
-    }
-#endif
-
-#ifdef CONFIG_ESP32S3_ZYBLCD_LCD
-
-#ifdef CONFIG_VIDEO_FB
-  ret = fb_register(0, 0);
-  if (ret < 0)
-    {
-      syslog(LOG_ERR, "Failed to initialize Frame Buffer Driver.\n");
-      return ret;
-    }
-#elif defined(CONFIG_LCD)
-  ret = board_lcd_initialize();
-  if (ret < 0)
-    {
-      syslog(LOG_ERR, "ERROR: Failed to initialize LCD.\n");
-      return ret;
-    }
-
-  ret = lcddev_register(0);
-  if (ret < 0)
-    {
-      syslog(LOG_ERR, "ERROR: lcddev_register() failed: %d\n", ret);
     }
 #endif
 
